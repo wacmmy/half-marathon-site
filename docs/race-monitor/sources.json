@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-23T10:30:00+08:00",
+  "updated_at": "2026-11-30T12:00:00+08:00",
   "schedule": "existing weekly Monday ~09:00 Asia/Shanghai ±15m; no new frequency",
   "sources": [
     {
@@ -15,7 +15,7 @@
         "汇跑赛事",
         "参赛助手"
       ],
-      "blind_spots": "平台也代售其他运营商赛事；不要把平台当全部赛事运营方；分页混推荐卡。2026-11-23：目录第6页已可读（上轮200无链接缺口关闭），新闻1–4页可读；新目录ID主要为北京轨迹联赛等范围外，第6页含金山平湖汇跑页（已收录，非新赛）"
+      "blind_spots": "平台也代售其他运营商赛事；不要把平台当全部赛事运营方；分页混推荐卡。2026-11-30：目录1–12页与新闻1–4页可读；新目录ID为北京日新月异跨年跑、中缅瑞丽半马、北京旅行跑及南京丽人18女子10KM等，均范围外，不是沪苏杭约2小时新赛"
     },
     {
       "id": "guolong",
@@ -29,7 +29,7 @@
       "channels": [
         "国龙体育"
       ],
-      "blind_spots": "接驳/证书/欢乐跑与主赛事分开；我要报名不证明有余量。2026-11-23：总裁PC目录按钮已改报名已截止，与移动端已满员一致"
+      "blind_spots": "接驳/证书/欢乐跑与主赛事分开；我要报名不证明有余量。2026-11-30：新ID 911305东黄山徒步（不收）、911521总裁短驳（非赛事、已结束）；总裁与金山平湖详情均为活动已结束"
     },
     {
       "id": "xuanda",
@@ -38,13 +38,14 @@
       "urls": [
         "https://www.xuhui-marathon.com/html/news.html",
         "https://www.xuhui-marathon.com/html/jsgc.html",
-        "https://www.xuhui-marathon.com/html/bmxz.html"
+        "https://www.xuhui-marathon.com/html/bmxz.html",
+        "https://www.xuhui-marathon.com/html/ljgg.html"
       ],
       "channels": [
         "汇体育",
         "上海西岸10K"
       ],
-      "blind_spots": "单赛事站而非公司总目录；摘要仍可能是2025旧名；报名按钮JS/微信，实时余量未核。2026-11-23：规程报名期11/18–22已过，新闻无新稿"
+      "blind_spots": "单赛事站而非公司总目录；摘要仍可能是2025旧名；报名按钮JS/微信，实时余量未核。2026-11-30：规程报名期11/18–22已过，新闻无新稿；领物通知页仍显示该部分内容更新中，无补报名"
     },
     {
       "id": "donghao",
@@ -52,12 +53,14 @@
       "priority": 0,
       "urls": [
         "https://static.shang-ma.com/web/index.html",
+        "https://static.shang-ma.com/web/match/index.html?eventId=235",
         "https://static.shang-ma.com/web/matchDetail/index.html?eventId=235",
+        "https://static.shang-ma.com/web/notes/index.html",
         "https://static.shang-ma.com/web/notesDetail/index.html?id=3353&eventId=235",
         "https://static.shang-ma.com/web/notesDetail/index.html?id=3366"
       ],
       "channels": [],
-      "blind_spots": "JS站须浏览器渲染。2026-11-23：本轮浏览器渲染成功；11/16之后无新公告；10K补充抽签缴费至11/20 17:00已过，报名按钮禁用"
+      "blind_spots": "JS站须浏览器渲染。HTTP直抓可能SSL失败。2026-11-30：浏览器渲染成功；11/16之后有4条新公告（id=3372/3371/3370/3368）均针对上海马拉松，不是10K窗口；10K报名按钮仍禁用；matchDetail?eventId=235本轮未出正文，以match/index.html?eventId=235为准"
     },
     {
       "id": "xempower",
@@ -79,7 +82,7 @@
         "http://jiaxingmarathon.umaysports.cn/"
       ],
       "channels": [],
-      "blind_spots": "官网仍SSL失败、嘉兴官方站仍HTTP500；2026-11-23已用地方新闻补证嘉兴完赛，公司总目录不算查完；不重复自动重试"
+      "blind_spots": "官网仍SSL失败、嘉兴官方站仍HTTP500；2026-11-30仍失败，公司总目录不算查完；不重复自动重试"
     },
     {
       "id": "borun",
@@ -90,7 +93,7 @@
         "https://gw.iborun.cn/info/"
       ],
       "channels": [],
-      "blind_spots": "赛事卡只有图片且无标题；必须收href进详情；日期不要读倒计时脚本。2026-11-23：products与info SSL恢复可读，目录1–4页与基线比对无新2026/2027详情URL"
+      "blind_spots": "赛事卡只有图片且无标题；必须收href进详情；日期不要读倒计时脚本。2026-11-30：products与info可读，目录1–4页与基线比对无新2026/2027详情URL"
     },
     {
       "id": "rtt",
@@ -104,7 +107,7 @@
       "channels": [
         "蒸蒸日上"
       ],
-      "blind_spots": "/registration旧页仍是2026；2027须用/regnotice及/regulation，不能继承旧报名时间。2026-11-23：新闻置顶赛事包12/28–31领取预告，非报名窗口变化；86950仍报名中"
+      "blind_spots": "/registration旧页仍是2026；2027须用/regnotice及/regulation，不能继承旧报名时间。2026-11-30：须知条文仍写大众报名至12/6 23:59额满即止；实际最酷入口86950已报满关闭。新闻置顶仍为12/28–31领取预告等，未见已报满公告。同日5.4公里趣跑生活节不单列、不冒充半程"
     },
     {
       "id": "shengba",
@@ -130,7 +133,7 @@
       "channels": [
         "金华金漪湖半程马拉松"
       ],
-      "blind_spots": "2026-11-23：公司新闻/报名/公告目录HTTP可读（上轮新闻SSL失败已恢复）；新闻最新仍为2025宁波马拉松等，报名目录仅西湖大学校园跑（已结束），无符合范围新公开路跑"
+      "blind_spots": "2026-11-30：公司新闻/报名/公告目录HTTP可读；新闻最新仍为2025宁波马拉松等，报名目录仍为西湖大学校园跑类，无符合范围新公开路跑"
     },
     {
       "id": "suao",
@@ -149,7 +152,7 @@
         "https://reg.zuicool.com/32366",
         "https://reg.zuicool.com/56761"
       ],
-      "blind_spots": "主办中国田协不等于运营方；平台深链可巡但不能冒充苏奥官方总目录；xishanmls本轮证书过期/校验失败，公司总目录仍缺；不要引用404应用宝页"
+      "blind_spots": "主办中国田协不等于运营方；平台深链可巡但不能冒充苏奥官方总目录；2026-11-30：81804太仓已关闭，32366西山漾仍报名中至11/30 17:00，56761太湖10K已关闭；xishanmls证书过期，公司总目录仍缺；不要引用404应用宝页"
     },
     {
       "id": "standard_chartered_10k",
@@ -161,7 +164,7 @@
         "https://sc.chinarun.com/"
       ],
       "known_event": "2026-05-16上海10K已过，监测下一届，不补入仍可报名",
-      "blind_spots": "渣打是品牌举办/赞助线，不能虚构运营公司；CHINARUN技术支持不是运营证明。2026-11-23：官网仍为2026-05-16届，未见下一届"
+      "blind_spots": "渣打是品牌举办/赞助线，不能虚构运营公司；CHINARUN技术支持不是运营证明。2026-11-30：官网仍为2026-05-16届，未见下一届"
     }
   ],
   "implementation_notes": [
@@ -169,6 +172,7 @@
     "源旧地址失效时保留失败记录；不要悄悄绕过登录或强行改状态",
     "嘉定新增/regnotice及2027报名86950；/registration明确旧届",
     "2026-11-19: 父级已将 suao、standard_chartered_10k 并入 sources 并去重。",
-    "2026-11-23: 吴中独立官网证书主机名不匹配，来源保留；西岸微信JS报名余量未核"
+    "2026-11-23: 吴中独立官网证书主机名不匹配，来源保留；西岸微信JS报名余量未核",
+    "2026-11-30: 萱达增列领物通知页 ljgg.html；东浩增列 10K 赛事首页 match/index.html?eventId=235 与全站公告 notes/index.html。未增加新运营商。吴中官网失败保留。"
   ]
 }
