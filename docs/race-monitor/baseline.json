@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-23T10:30:00+08:00",
+  "captured_at": "2026-11-30T12:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "site_version_compared": "2026-11-19 版 37 场；对照 2026-11-23 巡检",
+  "site_version_compared": "2026-11-23 版 37 场；对照 2026-11-30 巡检",
   "scope": "保留现站上海/杭州出发约2小时地理口径，仅半程及公路10K；不设未来三个月上限；全国目录先发现再筛",
-  "completeness": "固定名单12组来源已查；有迈公司目录与锡山官网仍失败；西岸实时报名为微信JS，余量未核；汇跑第6页缺口已关闭；大丰/博润上轮SSL故障已恢复；东浩本轮浏览器渲染成功",
+  "completeness": "固定名单12组来源已查；有迈公司目录与锡山/吴中官网仍失败；西岸实时报名为微信JS、领物页更新中；东浩本轮浏览器渲染成功；11/16后上马新公告4条均针对上海马拉松、不是10K窗口；嘉定入口已报满；太仓已截止；西山漾本轮上午仍报名中",
   "sources": [
     {
       "group": "huipao",
@@ -16997,7 +16997,7 @@
       ]
     }
   ],
-  "assessment_at": "2026-11-23T10:30:00+08:00",
+  "assessment_at": "2026-11-30T12:00:00+08:00",
   "source_observations": [
     {
       "group": "huipao",
@@ -17011,12 +17011,12 @@
     },
     {
       "group": "xuanda",
-      "coverage": "新闻、规程、报名须知；11/23已过公布报名期11/18–22，报名JS余量未核",
+      "coverage": "新闻、规程、报名须知；报名期11/18–22已过；领物通知页仍「该部分内容更新中」，无补报名",
       "status": "readable_registration_period_ended"
     },
     {
       "group": "donghao",
-      "coverage": "2026-11-23浏览器渲染首页、公告、10K详情；11/16后无新公告；补充抽签缴费窗已过",
+      "coverage": "2026-11-30浏览器渲染成功（HTTP直抓SSL失败）；11/16后4条新公告均针对上海马拉松；10K报名按钮仍禁用",
       "status": "browser_ok"
     },
     {
@@ -17036,8 +17036,8 @@
     },
     {
       "group": "rtt",
-      "coverage": "新闻含赛事包12/28–31预告；86950仍报名中",
-      "status": "readable_current_event"
+      "coverage": "新闻置顶仍11/17赛事包预告等；须知条文仍写大众报名至12/6 23:59；实际入口86950已报满关闭",
+      "status": "readable_entry_closed_full"
     },
     {
       "group": "shengba",
@@ -17051,7 +17051,7 @@
     },
     {
       "group": "suao",
-      "coverage": "最酷深链81804/32366/56761可读；xishanmls证书失败",
+      "coverage": "最酷深链可读：太仓81804已关闭，西山漾32366仍报名中，太湖56761已关闭；xishanmls证书仍失败；sxym规程/新闻HTTP500",
       "status": "partial_corporate_catalog_missing"
     },
     {
@@ -17157,8 +17157,9 @@
       "registration_start_date": "2026-11-19",
       "registration_start_time": null,
       "registration_end": "2026-12-06T23:59+08:00",
-      "status": "报名中（平台当次可读）；先到先得，额满即止",
-      "in_open_list": true,
+      "status": "2026-11-30最酷入口86950已报满关闭；须知条文仍写大众报名至12/6 23:59",
+      "in_open_list": false,
+      "closed_at": "2026-11-30",
       "eleven_star_end": "2026-11-29T18:00:00+08:00",
       "requirement": "报名截止日前24个月内2次10公里及以上距离比赛成绩；18岁以上；现场余量以报名端为准",
       "registration_url": "https://reg.zuicool.com/86950",
@@ -17387,6 +17388,94 @@
       "status": "js_wechat_inventory_unknown",
       "checked_date": "2026-11-23",
       "observation": "参赛报名为官网JS跳转微信，实时余量未核"
+    },
+    {
+      "group": "donghao",
+      "kind": "official",
+      "url": "https://static.shang-ma.com/",
+      "status": "http_ssl_failed_browser_ok",
+      "checked_date": "2026-11-30",
+      "checked_at": "2026-11-30T09:00:00+08:00",
+      "observation": "HTTP直抓SSL失败；本轮浏览器渲染首页、公告与10K页成功。不要把东浩记为本轮失败源"
+    },
+    {
+      "group": "donghao",
+      "kind": "official",
+      "url": "https://static.shang-ma.com/web/news/index.html",
+      "status": "failed_or_empty",
+      "checked_date": "2026-11-30",
+      "observation": "新闻列表页仍「暂无信息」；首页新闻区块正常"
+    },
+    {
+      "group": "donghao",
+      "kind": "event_detail",
+      "url": "https://static.shang-ma.com/web/match/matchDetail.html?eventId=235",
+      "status": "failed_or_empty",
+      "checked_date": "2026-11-30",
+      "observation": "matchDetail?eventId=235本轮未出正文；改用match/index.html?eventId=235"
+    },
+    {
+      "group": "xuanda",
+      "kind": "official",
+      "url": "https://www.xuhui-marathon.com/html/ljgg.html",
+      "status": "content_updating",
+      "checked_date": "2026-11-30",
+      "observation": "领物通知页仍显示「该部分内容更新中」，无补报名公告"
+    },
+    {
+      "group": "umay",
+      "url": "https://www.umaysports.cn/",
+      "status": "failed",
+      "checked_date": "2026-11-30",
+      "reason": "SSLError；与上轮同类，公司目录不算查完"
+    },
+    {
+      "group": "umay",
+      "url": "http://jiaxingmarathon.umaysports.cn/",
+      "status": "failed",
+      "checked_date": "2026-11-30",
+      "http_status": 500,
+      "reason": "HTTP 500"
+    },
+    {
+      "group": "suao",
+      "url": "https://www.xishanmls.com/",
+      "status": "failed",
+      "checked_date": "2026-11-30",
+      "observation": "证书过期/校验失败"
+    },
+    {
+      "group": "wuzhong",
+      "kind": "official",
+      "url": "https://no1.suzhou-marathon.com/",
+      "status": "failed",
+      "checked_date": "2026-11-30",
+      "reason": "证书主机名不匹配，不能记查完"
+    },
+    {
+      "group": "wse",
+      "kind": "official",
+      "url": "https://www.wse.run/p/match",
+      "status": "failed_or_empty",
+      "checked_date": "2026-11-30",
+      "observation": "HTTP200空白JS页，未渲染；开跑事实改用张家港市政府稿"
+    },
+    {
+      "group": "sxym",
+      "kind": "official",
+      "url": "http://sxym.org.cn/html/bmxz.html",
+      "status": "failed",
+      "checked_date": "2026-11-30",
+      "http_status": 500,
+      "observation": "规程页HTTP500；完赛改用澎湃政务稿"
+    },
+    {
+      "group": "sxym",
+      "kind": "official",
+      "url": "http://sxym.org.cn/html/news.html",
+      "status": "failed",
+      "checked_date": "2026-11-30",
+      "http_status": 500
     }
   ],
   "known_huipao_catalog_ids_page_6_2026_11_23": [
@@ -17408,5 +17497,17 @@
     "n6MVGlkDopQOjwvZWQB3",
     "n6MVGlkDopw6jwvZWQB3",
     "r5vKA2RDzq2EmnGwWq8b"
+  ],
+  "known_huipao_catalog_ids_added_2026_11_30": [
+    "AgWXrnZ0MWv5DwzQ5a9G",
+    "1r4zBOejA3enmv89qVxQ",
+    "q97BYe8DO6bAmL54MpQv",
+    "yvkrBMpD5WBz0Wn9281Z",
+    "5VApq2KDVx8M0Gz4oNW3",
+    "KeAJ9w3DgkQRDqnE1o28"
+  ],
+  "known_guolong_event_ids_added_2026_11_30": [
+    911305,
+    911521
   ]
 }
