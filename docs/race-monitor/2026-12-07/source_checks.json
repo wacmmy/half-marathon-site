@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-07T12:00:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "compared_to": "2026-11-30",
+  "source_checks": [
+    {
+      "group": "huipao",
+      "checked_at": "2026-12-07T09:20:00+08:00",
+      "status": "readable",
+      "coverage": "目录1–13页、新闻1–5页标题、NB/总裁样本、新ID详情",
+      "new_ids": [
+        "A63XdLj8e4Jglq0JqwoM"
+      ],
+      "notes": "登高迎新跑范围内；新闻详情/post/失败"
+    },
+    {
+      "group": "guolong",
+      "checked_at": "2026-12-07T09:21:00+08:00",
+      "status": "readable",
+      "coverage": "目录1–3页至已知条目，总裁PC+移动，金山平湖",
+      "new_ids": [
+        "912728"
+      ],
+      "notes": "912728为志愿者证书，非范围内新赛；总裁与金山平湖已结束"
+    },
+    {
+      "group": "xuanda",
+      "checked_at": "2026-12-07T09:22:00+08:00",
+      "status": "readable_after_retry",
+      "coverage": "news/jsgc/bmxz/ljgg",
+      "notes": "首次HTTP超时后重试成功；领物页仍更新中；未与Keep合并"
+    },
+    {
+      "group": "donghao",
+      "checked_at": "2026-12-07T09:26:00+08:00",
+      "status": "browser_ok",
+      "coverage": "首页、全站公告、10K页、matchDetail?eventId=235",
+      "new_announcement_ids": [
+        "3384",
+        "3382",
+        "3380",
+        "3378",
+        "3376"
+      ],
+      "notes": "新公告非10K窗口；报名按钮仍禁用；matchDetail已出9月原档正文"
+    },
+    {
+      "group": "xempower",
+      "checked_at": "2026-12-07T09:21:00+08:00",
+      "status": "readable",
+      "notes": "无范围内新赛"
+    },
+    {
+      "group": "umay",
+      "checked_at": "2026-12-07T09:21:00+08:00",
+      "status": "failed_catalog",
+      "notes": "证书过期/超时；放宽后仅2021旧闻；嘉兴站500/超时；目录不算查完"
+    },
+    {
+      "group": "borun",
+      "checked_at": "2026-12-07T09:22:00+08:00",
+      "status": "readable",
+      "coverage": "products 1–4页、info首页",
+      "notes": "详情URL与基线路径一致，无新2026/2027详情URL"
+    },
+    {
+      "group": "rtt",
+      "checked_at": "2026-12-07T09:20:00+08:00",
+      "status": "readable_entry_closed_full",
+      "notes": "须知条文未改；86950仍关闭已报满"
+    },
+    {
+      "group": "shengba",
+      "checked_at": "2026-12-07T09:21:00+08:00",
+      "status": "readable_single_event_only",
+      "notes": "无2027新公告"
+    },
+    {
+      "group": "dafeng",
+      "checked_at": "2026-12-07T09:21:00+08:00",
+      "status": "readable",
+      "notes": "无符合范围新公开路跑"
+    },
+    {
+      "group": "suao",
+      "checked_at": "2026-12-07T09:21:00+08:00",
+      "status": "partial_corporate_catalog_missing",
+      "notes": "81804/32366/56761均已关闭；抽签结果原文未见；xishanmls证书失败但放宽后可见2026全程"
+    },
+    {
+      "group": "standard_chartered_10k",
+      "checked_at": "2026-12-07T09:21:00+08:00",
+      "status": "readable_monitor_next",
+      "notes": "仍2026-05-16届"
+    },
+    {
+      "group": "fuyi",
+      "checked_at": "2026-12-07T09:23:00+08:00",
+      "status": "readable_event_pages_corporate_catalog_missing",
+      "notes": "新增来源；赛事页/最酷入口可读，公司站不可用"
+    },
+    {
+      "group": "tongxiang_half",
+      "checked_at": "2026-12-07T09:24:00+08:00",
+      "status": "readable_event_pages_corporate_catalog_missing",
+      "notes": "新增来源；中国马拉松/最酷/黑练可读，独立官网未找到"
+    },
+    {
+      "group": "gapfill",
+      "checked_at": "2026-12-07T09:26:00+08:00",
+      "status": "partial",
+      "coverage": "最酷沪苏浙/江浙、黑练沪苏浙、中国马拉松、浙马日历",
+      "notes": "补桐乡；监测无锡马拉松；不扩收南京仙林等"
+    }
+  ],
+  "known_huipao_catalog_ids_added_2026_12_07": [
+    "A63XdLj8e4Jglq0JqwoM"
+  ],
+  "known_guolong_event_ids_added_2026_12_07": [
+    "912728"
+  ],
+  "samples": {
+    "huipao_nb10k": "https://www.ihuipao.com/race/yOVK1dkmkYk3jY4wQ2or",
+    "huipao_zongcai": "https://www.ihuipao.com/race/n6MVGlkDopQOjwvZWQB3",
+    "guolong_zongcai_ended": true,
+    "guolong_jinshan_ended": true,
+    "xuanda_westbund_not_merged_with_keep": true
+  }
+}
