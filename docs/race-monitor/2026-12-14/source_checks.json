@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-14T09:50:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "compared_to": "2026-12-07",
+  "source_checks": [
+    {
+      "group": "huipao",
+      "checked_at": "2026-12-14T09:26:00+08:00",
+      "status": "readable",
+      "coverage": "目录1–16页翻至12-07已知条目之后，新闻1–6页标题，NB/总裁样本，奉贤新ID详情，登高详情",
+      "new_ids": [
+        "n6NygxDqowKlWw0qPZeb",
+        "qM4G6eD2erQgqomYpZzn",
+        "5VApq2KDVx6q0Gz4oNW3"
+      ],
+      "notes": "主列表新增奉贤元旦迎新跑（范围内）；东黄山徒步、环太湖骑跑嘉年华不收；新闻详情/post/仍fsockopen失败"
+    },
+    {
+      "group": "guolong",
+      "checked_at": "2026-12-14T09:26:00+08:00",
+      "status": "readable",
+      "coverage": "赛事目录1–3页、新闻mid=49914、公告mid=49913、912728、总裁PC与移动页、金山平湖",
+      "new_ids": [],
+      "notes": "无新范围内赛事；总裁、金山平湖已结束"
+    },
+    {
+      "group": "xuanda",
+      "checked_at": "2026-12-14T09:26:00+08:00",
+      "status": "readable_after_retry",
+      "coverage": "news/jsgc/bmxz/ljgg",
+      "new_ids": [],
+      "notes": "bmxz、ljgg首次SSL失败后重试成功；领物页仍更新中；新闻列表新见12/04数据揭秘稿，非窗口"
+    },
+    {
+      "group": "donghao",
+      "checked_at": "2026-12-14T09:27:00+08:00",
+      "status": "browser_ok",
+      "coverage": "HTTP壳；API公告详情；浏览器渲染全站公告列表（98条）、10K赛事页、规程页、首页",
+      "new_ids": [
+        "3386",
+        "3388",
+        "3390"
+      ],
+      "notes": "浏览器复核：3384之后新增3390/3388/3386（均12/07上海马拉松成绩公示），与10K无关；10K「我要报名」「立即报名」均disabled；规程页仍写2026-10-25原档",
+      "checked_until": "2026-12-14T09:48:00+08:00"
+    },
+    {
+      "group": "xempower",
+      "checked_at": "2026-12-14T09:27:00+08:00",
+      "status": "readable",
+      "coverage": "首页、/video/news",
+      "new_ids": [],
+      "notes": "无范围内新赛"
+    },
+    {
+      "group": "umay",
+      "checked_at": "2026-12-14T09:27:00+08:00",
+      "status": "failed_catalog",
+      "coverage": "官网、嘉兴站",
+      "new_ids": [],
+      "notes": "SSL EOF/broken pipe、empty reply；不算查完"
+    },
+    {
+      "group": "borun",
+      "checked_at": "2026-12-14T09:28:00+08:00",
+      "status": "readable",
+      "coverage": "products 1–5页（?page=N）、info",
+      "new_ids": [
+        "/2027-p00191p1.html"
+      ],
+      "notes": "复核确认?page=2–5可翻页；唯一新详情2027-p00191p1为2027重庆铜梁马拉松，超出范围；其余详情URL与基线一致"
+    },
+    {
+      "group": "rtt",
+      "checked_at": "2026-12-14T09:28:00+08:00",
+      "status": "readable_entry_closed_full",
+      "coverage": "新闻1页、规程、须知、最酷86950",
+      "new_ids": [],
+      "notes": "与12-07一致；86950仍关闭"
+    },
+    {
+      "group": "shengba",
+      "checked_at": "2026-12-14T09:28:00+08:00",
+      "status": "readable_single_event_only",
+      "coverage": "黄浦官网首页",
+      "new_ids": [],
+      "notes": "无2027公告"
+    },
+    {
+      "group": "dafeng",
+      "checked_at": "2026-12-14T09:28:00+08:00",
+      "status": "readable",
+      "coverage": "新闻mid=76061",
+      "new_ids": [],
+      "notes": "标题未变"
+    },
+    {
+      "group": "suao",
+      "checked_at": "2026-12-14T09:28:00+08:00",
+      "status": "partial_corporate_catalog_missing",
+      "coverage": "证据页907169、81804、32366、56761、锡山官网",
+      "new_ids": [],
+      "notes": "三入口仍关闭；抽签结果原文未见；锡山证书过期放宽后可读；公司总目录仍缺"
+    },
+    {
+      "group": "standard_chartered_10k",
+      "checked_at": "2026-12-14T09:28:00+08:00",
+      "status": "readable_monitor_next",
+      "coverage": "https://sc.chinarun.com/",
+      "new_ids": [],
+      "notes": "仍2026届"
+    },
+    {
+      "group": "fuyi",
+      "checked_at": "2026-12-14T09:26:00+08:00",
+      "status": "readable_event_pages_corporate_catalog_missing",
+      "coverage": "汇跑A63XdLj8e4Jglq0JqwoM、赛会通913017、最酷52341",
+      "new_ids": [],
+      "notes": "已关闭/报名已截止；抽签12/14 15:00尚未到",
+      "checked_until": "2026-12-14T09:29:00+08:00"
+    },
+    {
+      "group": "tongxiang_half",
+      "checked_at": "2026-12-14T09:29:00+08:00",
+      "status": "readable_open",
+      "coverage": "中国马拉松/最酷/黑练66254",
+      "new_ids": [],
+      "notes": "正在报名，至12/18 18:00"
+    },
+    {
+      "group": "gapfill",
+      "checked_at": "2026-12-14T09:29:00+08:00",
+      "status": "partial",
+      "coverage": "最酷江浙及按月列表、黑练沪苏浙日历、中国马拉松首页与候选详情、浙马日历、无锡官网、吴中替代页、公开检索",
+      "new_ids": [
+        "71325 奉贤",
+        "21203 无锡"
+      ],
+      "notes": "补收奉贤、无锡半程；长宁上海滩100徒步、句容宝华山10K超出车程、青田6.8K不收；马拉马拉目录请求失败；数字心动首页可读但非赛事目录；田协目录本轮未单独打开",
+      "checked_until": "2026-12-14T09:50:00+08:00"
+    },
+    {
+      "group": "wuxi_marathon",
+      "checked_at": "2026-12-14T09:29:00+08:00",
+      "status": "readable",
+      "coverage": "官网首页、规程、报名须知、中国马拉松/最酷21203",
+      "new_ids": [],
+      "notes": "确认设半程9000人，预报名至12/31 17:00",
+      "checked_until": "2026-12-14T09:34:00+08:00"
+    },
+    {
+      "group": "fengxian_newyear_run",
+      "checked_at": "2026-12-14T09:31:00+08:00",
+      "status": "readable",
+      "coverage": "汇跑详情、最酷12096、中国马拉松/最酷/黑练71325、上海奉贤网易号",
+      "new_ids": [],
+      "notes": "报名中，至12/20 20:00",
+      "checked_until": "2026-12-14T09:40:00+08:00"
+    },
+    {
+      "group": "wuzhong",
+      "checked_at": "2026-12-14T09:29:00+08:00",
+      "status": "failed_official_alternatives_readable",
+      "coverage": "官网、中国马拉松/最酷/黑练25538",
+      "new_ids": [],
+      "notes": "官网证书主机名不匹配、重试HTTP 500；替代页仍写拟定、敬请期待"
+    },
+    {
+      "group": "wse",
+      "checked_at": "2026-12-14T09:29:00+08:00",
+      "status": "browser_required",
+      "coverage": "https://www.wse.run/p/match",
+      "new_ids": [],
+      "notes": "HTTP 200 空白页"
+    }
+  ],
+  "known_huipao_catalog_ids_added_2026_12_14": [
+    "n6NygxDqowKlWw0qPZeb",
+    "qM4G6eD2erQgqomYpZzn",
+    "5VApq2KDVx6q0Gz4oNW3"
+  ],
+  "known_guolong_event_ids_added_2026_12_14": [],
+  "samples": {
+    "huipao_nb10k": "https://www.ihuipao.com/race/yOVK1dkmkYk3jY4wQ2or",
+    "huipao_zongcai": "https://www.ihuipao.com/race/n6MVGlkDopQOjwvZWQB3",
+    "guolong_zongcai_ended": true,
+    "guolong_jinshan_ended": true
+  }
+}
