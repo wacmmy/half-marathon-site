@@ -26,7 +26,7 @@ jobs:
 
       - name: Build
         env:
-          BRIEFING_DATE: "2026-12-14"
+          BRIEFING_DATE: "2026-12-21"
         run: node build.mjs
 
       - name: Publish dist to gh-pages
