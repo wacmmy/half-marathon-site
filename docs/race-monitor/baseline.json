@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-14T09:50:00+08:00",
+  "captured_at": "2026-12-21T09:45:00+08:00",
   "timezone": "Asia/Shanghai",
-  "site_version_compared": "2026-12-07 版 39 场；对照 2026-12-14 巡检，更新后 41 场",
+  "site_version_compared": "2026-12-14 版 41 场；对照 2026-12-21 巡检，更新后仍为 41 场",
   "scope": "保留现站上海/杭州出发约2小时地理口径，仅半程及公路10K；不设未来三个月上限；全国目录先发现再筛",
-  "completeness": "14 组登记来源及补漏层已逐项打开或尝试；新增奉贤元旦迎新跑 10K 与 2027 无锡马拉松·半程（均可报）；登高迎新跑入口已关闭，移出还能报名；桐乡半程仍可报至 12/18 18:00；西山漾/太仓/嘉定/太湖10K 入口仍关闭；有迈官网与嘉兴站、吴中官网仍失败；WSE 空白页；上马 HTTP 仅 JS 壳，改用公开 API 读取公告与 10K 状态；汇跑新闻详情 /post/ 仍失败",
+  "completeness": "14 组登记来源及补漏层已逐项打开或尝试；新增 0 场；奉贤元旦迎新跑 10K、桐乡半程截止已过，移出还能报名；无锡马拉松·半程仍可报至 12/31 17:00；登高/西山漾/太仓/嘉定等入口仍关闭；有迈官网仍失败，嘉兴站可读；吴中官网 HTTP 500；上马 HTTP 仅 JS 壳，已用 API 与浏览器渲染复核；WSE 本轮浏览器渲染成功；汇跑新闻 /post/ 仍失败",
   "sources": [
     {
       "group": "huipao",
@@ -16997,109 +16997,109 @@
       ]
     }
   ],
-  "assessment_at": "2026-12-14T09:50:00+08:00",
+  "assessment_at": "2026-12-21T09:45:00+08:00",
   "source_observations": [
     {
       "group": "huipao",
-      "coverage": "目录 1–16 页、新闻 1–6 页标题、NB/总裁样本、新 ID 详情、登高详情",
+      "coverage": "目录 1–18 页，新闻 1–8 页标题，NB/总裁/登高/奉贤详情，新 ID 详情",
       "status": "readable",
-      "notes": "主列表新 ID n6NygxDqowKlWw0qPZeb 奉贤元旦迎新跑（范围内，收录）；qM4G6eD2erQgqomYpZzn 东黄山徒步（不收）；侧栏 5VApq2KDVx6q0Gz4oNW3 环太湖骑跑嘉年华（不收）。新闻页新见无锡马拉松 2027 报名稿及 NB10K 12/18–19 报到预约（领物，非窗口）。新闻详情 /post/ 仍 fsockopen 失败"
+      "notes": "主列表唯一新 ID LN7OlWmEy94gpLm2dKbJ 下花园超级越野赛，不收。新闻新见 12/17 西安马拉松违规人员处罚公告，无关。新闻详情 /post/ 仍返回错误页。"
     },
     {
       "group": "guolong",
-      "coverage": "赛事目录 1–3 页至已知条目、新闻/公告、912728、总裁 PC+移动、金山平湖",
+      "coverage": "赛事目录、新闻/公告、912728、总裁 PC+移动、金山平湖",
       "status": "readable",
-      "notes": "无新范围内赛事 ID；顶部为东黄山徒步（已截止）；总裁与金山平湖已结束"
+      "notes": "无新 ID；总裁、金山平湖已结束。"
     },
     {
       "group": "xuanda",
-      "coverage": "news/jsgc/bmxz/ljgg",
+      "coverage": "新闻、规程、报名须知、领物通知",
       "status": "readable_after_retry",
-      "notes": "bmxz、ljgg 首次 SSL 失败，09:35 重试成功；规程/须知/领物与 12-07 一致，ljgg 仍更新中；新闻列表新见 12/04「数据揭秘」稿，非窗口"
+      "notes": "bmxz 首次 SSL 失败，09:24 重试成功。新闻新增配速员名单、参赛号码开放查询，不是报名重开；领物页仍「该部分内容更新中」。"
     },
     {
       "group": "donghao",
-      "coverage": "HTTP 壳 + apih5 公开 API：公告详情 3376–3410、eventsNews/235、event/web/query/detail?marathonEventId=235",
-      "status": "api_readable_http_shell_only",
-      "notes": "3384 之后新公告 3386/3388/3390（12/07 上午）均为 2026 上海马拉松成绩公示；10K eventsNews 与 12-07 一致；canEntry=0。页面报名按钮视觉状态需浏览器渲染复核"
+      "coverage": "HTTP 壳；公开 API；09:22 浏览器渲染",
+      "status": "browser_ok",
+      "notes": "新公告 3410/3411 为 12/18 上海 10K 领物通知；3406 香港站不收；canEntry=0。10K 报名按钮仍 disabled。"
     },
     {
       "group": "xempower",
       "coverage": "首页、新闻中心",
       "status": "readable",
-      "notes": "与此前快照一致，新闻仍 2024/2025"
+      "notes": "新闻仍是旧稿。"
     },
     {
       "group": "umay",
       "coverage": "官网、嘉兴站",
       "status": "failed_catalog",
-      "notes": "https SSL EOF/broken pipe，http 与嘉兴站 empty reply；09:50 重试仍失败；目录不算查完"
+      "notes": "官网仍失败；嘉兴站 http 可读仍 2026 届。公司总目录不算查完。"
     },
     {
       "group": "borun",
-      "coverage": "products 首页、info",
+      "coverage": "products 1–5 页、info",
       "status": "readable",
-      "notes": "新详情 2027-p00191p1 为重庆铜梁马拉松，超出范围"
+      "notes": "详情 URL 与 12-14 基线一致；info 无范围内新增。"
     },
     {
       "group": "rtt",
       "coverage": "新闻、规程、须知、最酷 86950",
       "status": "readable_entry_closed_full",
-      "notes": "正文与 12-07 一致；86950 仍关闭"
+      "notes": "新闻仍 11/17；86950 仍关闭已报满。"
     },
     {
       "group": "shengba",
       "coverage": "黄浦官网首页",
       "status": "readable_single_event_only",
-      "notes": "仍 2026 届，无 2027"
+      "notes": "仍 2026 黄浦半程。"
     },
     {
       "group": "dafeng",
       "coverage": "新闻 mid=76061",
       "status": "readable",
-      "notes": "标题未变"
+      "notes": "无相关变化。"
     },
     {
       "group": "suao",
-      "coverage": "证据页 907169、最酷 81804/32366/56761、锡山官网",
+      "coverage": "证据页、最酷三入口、锡山官网",
       "status": "partial_corporate_catalog_missing",
-      "notes": "三入口仍关闭；抽签结果原文仍未见；锡山证书过期放宽后可读 2026 全程"
+      "notes": "太仓、西山漾、太湖 10K 仍关闭；锡山仍 2026 全程；公司总目录仍缺。"
     },
     {
       "group": "standard_chartered_10k",
       "coverage": "https://sc.chinarun.com/",
       "status": "readable_monitor_next",
-      "notes": "仍 2026 届"
+      "notes": "仍 2026 届。"
     },
     {
       "group": "fuyi",
-      "coverage": "汇跑 A63XdLj8e4Jglq0JqwoM、赛会通 913017、最酷 52341",
+      "coverage": "汇跑、赛会通、最酷 52341",
       "status": "readable_event_pages_corporate_catalog_missing",
-      "notes": "报名已截止/已关闭；抽签 12/14 15:00 尚未到"
+      "notes": "最酷仍已关闭；赛会通仍报名已截止；登高抽签结果原文未见。"
     },
     {
       "group": "tongxiang_half",
       "coverage": "中国马拉松/最酷/黑练 66254",
-      "status": "readable_event_pages_corporate_catalog_missing",
-      "notes": "仍正在报名，至 12/18 18:00"
+      "status": "readable_closed",
+      "notes": "最酷已截止，黑练报名已结束；移出还能报名。"
     },
     {
       "group": "wuxi_marathon",
-      "coverage": "官网首页、规程、报名须知；中国马拉松/最酷 21203",
+      "coverage": "官网、中国马拉松/最酷 21203",
       "status": "readable",
-      "notes": "本轮新增来源；确认设半程 9000 人"
+      "notes": "仍在预报名期至 12/31 17:00。"
     },
     {
       "group": "fengxian_newyear_run",
-      "coverage": "汇跑详情、最酷 12096、中国马拉松/黑练 71325、上海奉贤网易号",
-      "status": "readable",
-      "notes": "本轮新增来源；报名中至 12/20 20:00"
+      "coverage": "汇跑、最酷 12096、中国马拉松/黑练 71325",
+      "status": "readable_closed",
+      "notes": "已关闭/已截止；移出还能报名；中签名单原文未见。"
     },
     {
       "group": "gapfill",
-      "coverage": "最酷江浙/按月、黑练沪苏浙、中国马拉松、浙马日历、公开检索",
+      "coverage": "最酷、黑练、中国马拉松、浙马、公开检索",
       "status": "partial",
-      "notes": "发现奉贤、无锡半程；长宁上海滩100（徒步）、句容宝华山 10K（超出车程）、青田 6.8K 不收；2027 上海半程马拉松仅见「预计 3/21 或 3/14」社区整理，未见官方公告，先监测；马拉马拉目录请求失败；数字心动首页可读但非赛事目录"
+      "notes": "无新增范围内赛事；浙马移动端 410；马拉马拉、田协、数字心动目录仍不算查完。"
     }
   ],
   "known_race_records": [
@@ -17269,7 +17269,7 @@
       "registration_end": "2026-12-12T18:00:00+08:00",
       "draw_at": "2026-12-14T15:00:00+08:00",
       "gate": "先缴费后抽签；10公里满额后抽签加候补",
-      "status": "2026-12-14 上午最酷入口 52341 显示「已关闭」、各组「已截止」；赛会通 913017 显示「报名已截止」；12/12 18:00 截止已过，移出还能报名。抽签定于 12/14 15:00，本轮核查时尚未到点，不能写成已出签",
+      "status": "2026-12-14 上午最酷入口 52341 显示「已关闭」；12/12 18:00 截止已过，移出还能报名。抽签定于 12/14 15:00；2026-12-21 公开检索未见抽签结果原文，不能写成已出签",
       "in_open_list": false,
       "registration_url": "https://reg.zuicool.com/52341",
       "official_url": "https://www.ihuipao.com/race/A63XdLj8e4Jglq0JqwoM",
@@ -17307,8 +17307,8 @@
       "registration_start": "2026-12-01T10:00:00+08:00",
       "registration_end": "2026-12-18T18:00:00+08:00",
       "draw_at": "2026-12-25T10:00:00+08:00",
-      "status": "2026-12-14 中国马拉松/最酷/黑练仍在预报名期，黑练显示「正在报名」、报名截止 12月18日 18:00；列入还能报名；不承诺即时有名额",
-      "in_open_list": true,
+      "status": "2026-12-21 最酷赛事页已截止，黑练报名已结束；12/18 18:00 截止已过，移出还能报名。抽签按公开稿定于 12/25 10:00 公布",
+      "in_open_list": false,
       "registration_url": "https://zuicool.com/event/66254",
       "official_url": "https://chinamarathon.com/events/66254",
       "entry_channels": [
@@ -17338,8 +17338,8 @@
       "registration_start": "2026-12-10（官方稿写「即日起」，未写钟点）",
       "registration_end": "2026-12-20T20:00:00+08:00",
       "entry": "https://reg.zuicool.com/12096",
-      "status": "2026-12-14 最酷入口报名中，黑练赛事页正在报名；先缴费后抽签；列入还能报名",
-      "in_open_list": true,
+      "status": "2026-12-21 最酷 12096 已关闭、各组已截止；黑练报名刚刚结束；12/20 20:00 截止已过，移出还能报名。中签名单按规程于摇号结束后 3 个工作日内公布，本轮公开检索未见原文",
+      "in_open_list": false,
       "added": "2026-12-14",
       "evidence": [
         "https://www.ihuipao.com/race/n6NygxDqowKlWw0qPZeb",
@@ -17361,7 +17361,7 @@
       "draw": "2027-01-12（未写钟点）",
       "payment_window": "抽签结果公布后至 2027-01-17 17:00，仅中签及候补",
       "entry": "https://www.wuximarathon.com/",
-      "status": "2026-12-14 官网规程列半程 9000 人；在预报名期内，列入还能报名；先抽签后付款",
+      "status": "2026-12-21 最酷仍「点此报名」；官网预报名仍 12/8 10:00–12/31 17:00；在预报名期内，列入还能报名；先抽签后付款",
       "in_open_list": true,
       "added": "2026-12-14",
       "evidence": [
@@ -17371,7 +17371,7 @@
       ]
     }
   ],
-  "next_run_method": "先比较规范化赛事 URL+标题；沿分页翻到本轮已知条目（汇跑新增 n6NygxDqowKlWw0qPZeb、qM4G6eD2erQgqomYpZzn、5VApq2KDVx6q0Gz4oNW3；国龙已知至 912728）。关注：奉贤 12/20 20:00 截止与中签名单（摇号结束后 3 个工作日内）；桐乡 12/18 18:00 截止与 12/25 10:00 抽签；无锡马拉松半程 12/31 17:00 截止与 1/12 抽签；登高 12/14 15:00 抽签后是否有结果（中签缴费不当作大众重开）；西山漾/太仓官方抽签结果；西岸领物通知；渣打下一届；嘉定补报名；2027 上海半程马拉松、杭州西湖/梦想小镇半程等是否官宣。有迈、锡山、吴中、苏奥总目录失败项继续找替代入口。",
+  "next_run_method": "先比较规范化赛事 URL+标题；沿分页翻到本轮已知条目（汇跑新增 LN7OlWmEy94gpLm2dKbJ，国龙已知至 912728）。关注：桐乡 12/25 10:00 抽签结果；奉贤中签名单（摇号结束后 3 个工作日内）；无锡半程 12/31 17:00 截止与 1/12 抽签；登高、西山漾、太仓官方抽签结果；西岸领物通知；上海 10K 12/25–26 领物之后是否有变化；渣打下一届；嘉定是否补报名；2027 上海半程、杭州西湖半程、梦想小镇半程是否官宣。有迈官网、吴中、苏奥总目录失败项继续找替代入口。",
   "source_health_failures": [
     {
       "group": "borun",
@@ -17755,10 +17755,10 @@
     912728
   ],
   "previous_round": {
-    "captured_at": "2026-12-07T12:00:00+08:00",
-    "site_version_compared": "2026-11-30 版 37 场；对照 2026-12-07 巡检，更新后 39 场",
-    "completeness": "固定名单12组来源已查；新增易跑登高迎新跑10K与桐乡半程（均可报）；西山漾入口已关闭移出还能报名，公开检索未见抽签结果原文；太仓仍关闭，抽签日未见官方结果原文；嘉定仍报满关闭，须知12/6 23:59已过仍无补报名；有迈公司目录与锡山/吴中官网仍失败；西岸领物页仍更新中；东浩浏览器渲染成功，新公告5条均非10K窗口；无锡马拉松2027先监测、不按已核实半程收录",
-    "assessment_at": "2026-12-07T12:00:00+08:00"
+    "captured_at": "2026-12-14T09:50:00+08:00",
+    "site_version_compared": "2026-12-07 版 39 场；对照 2026-12-14 巡检，更新后 41 场",
+    "completeness": "14 组登记来源及补漏层已逐项打开或尝试；新增奉贤元旦迎新跑 10K 与 2027 无锡马拉松·半程（均可报）；登高迎新跑入口已关闭，移出还能报名；桐乡半程仍可报至 12/18 18:00；西山漾/太仓/嘉定/太湖10K 入口仍关闭；有迈官网与嘉兴站、吴中官网仍失败；WSE 空白页；上马 HTTP 仅 JS 壳，改用公开 API 读取公告与 10K 状态；汇跑新闻详情 /post/ 仍失败",
+    "assessment_at": "2026-12-14T09:50:00+08:00"
   },
   "round_snapshots_2026_12_14": [
     {
@@ -18250,5 +18250,116 @@
       "status": "partial",
       "notes": "补桐乡；监测无锡马拉松；不扩收南京仙林等"
     }
-  ]
+  ],
+  "source_observations_2026_12_14": [
+    {
+      "group": "huipao",
+      "coverage": "目录 1–16 页、新闻 1–6 页标题、NB/总裁样本、新 ID 详情、登高详情",
+      "status": "readable",
+      "notes": "主列表新 ID n6NygxDqowKlWw0qPZeb 奉贤元旦迎新跑（范围内，收录）；qM4G6eD2erQgqomYpZzn 东黄山徒步（不收）；侧栏 5VApq2KDVx6q0Gz4oNW3 环太湖骑跑嘉年华（不收）。新闻页新见无锡马拉松 2027 报名稿及 NB10K 12/18–19 报到预约（领物，非窗口）。新闻详情 /post/ 仍 fsockopen 失败"
+    },
+    {
+      "group": "guolong",
+      "coverage": "赛事目录 1–3 页至已知条目、新闻/公告、912728、总裁 PC+移动、金山平湖",
+      "status": "readable",
+      "notes": "无新范围内赛事 ID；顶部为东黄山徒步（已截止）；总裁与金山平湖已结束"
+    },
+    {
+      "group": "xuanda",
+      "coverage": "news/jsgc/bmxz/ljgg",
+      "status": "readable_after_retry",
+      "notes": "bmxz、ljgg 首次 SSL 失败，09:35 重试成功；规程/须知/领物与 12-07 一致，ljgg 仍更新中；新闻列表新见 12/04「数据揭秘」稿，非窗口"
+    },
+    {
+      "group": "donghao",
+      "coverage": "HTTP 壳 + apih5 公开 API：公告详情 3376–3410、eventsNews/235、event/web/query/detail?marathonEventId=235",
+      "status": "api_readable_http_shell_only",
+      "notes": "3384 之后新公告 3386/3388/3390（12/07 上午）均为 2026 上海马拉松成绩公示；10K eventsNews 与 12-07 一致；canEntry=0。页面报名按钮视觉状态需浏览器渲染复核"
+    },
+    {
+      "group": "xempower",
+      "coverage": "首页、新闻中心",
+      "status": "readable",
+      "notes": "与此前快照一致，新闻仍 2024/2025"
+    },
+    {
+      "group": "umay",
+      "coverage": "官网、嘉兴站",
+      "status": "failed_catalog",
+      "notes": "https SSL EOF/broken pipe，http 与嘉兴站 empty reply；09:50 重试仍失败；目录不算查完"
+    },
+    {
+      "group": "borun",
+      "coverage": "products 首页、info",
+      "status": "readable",
+      "notes": "新详情 2027-p00191p1 为重庆铜梁马拉松，超出范围"
+    },
+    {
+      "group": "rtt",
+      "coverage": "新闻、规程、须知、最酷 86950",
+      "status": "readable_entry_closed_full",
+      "notes": "正文与 12-07 一致；86950 仍关闭"
+    },
+    {
+      "group": "shengba",
+      "coverage": "黄浦官网首页",
+      "status": "readable_single_event_only",
+      "notes": "仍 2026 届，无 2027"
+    },
+    {
+      "group": "dafeng",
+      "coverage": "新闻 mid=76061",
+      "status": "readable",
+      "notes": "标题未变"
+    },
+    {
+      "group": "suao",
+      "coverage": "证据页 907169、最酷 81804/32366/56761、锡山官网",
+      "status": "partial_corporate_catalog_missing",
+      "notes": "三入口仍关闭；抽签结果原文仍未见；锡山证书过期放宽后可读 2026 全程"
+    },
+    {
+      "group": "standard_chartered_10k",
+      "coverage": "https://sc.chinarun.com/",
+      "status": "readable_monitor_next",
+      "notes": "仍 2026 届"
+    },
+    {
+      "group": "fuyi",
+      "coverage": "汇跑 A63XdLj8e4Jglq0JqwoM、赛会通 913017、最酷 52341",
+      "status": "readable_event_pages_corporate_catalog_missing",
+      "notes": "报名已截止/已关闭；抽签 12/14 15:00 尚未到"
+    },
+    {
+      "group": "tongxiang_half",
+      "coverage": "中国马拉松/最酷/黑练 66254",
+      "status": "readable_event_pages_corporate_catalog_missing",
+      "notes": "仍正在报名，至 12/18 18:00"
+    },
+    {
+      "group": "wuxi_marathon",
+      "coverage": "官网首页、规程、报名须知；中国马拉松/最酷 21203",
+      "status": "readable",
+      "notes": "本轮新增来源；确认设半程 9000 人"
+    },
+    {
+      "group": "fengxian_newyear_run",
+      "coverage": "汇跑详情、最酷 12096、中国马拉松/黑练 71325、上海奉贤网易号",
+      "status": "readable",
+      "notes": "本轮新增来源；报名中至 12/20 20:00"
+    },
+    {
+      "group": "gapfill",
+      "coverage": "最酷江浙/按月、黑练沪苏浙、中国马拉松、浙马日历、公开检索",
+      "status": "partial",
+      "notes": "发现奉贤、无锡半程；长宁上海滩100（徒步）、句容宝华山 10K（超出车程）、青田 6.8K 不收；2027 上海半程马拉松仅见「预计 3/21 或 3/14」社区整理，未见官方公告，先监测；马拉马拉目录请求失败；数字心动首页可读但非赛事目录"
+    }
+  ],
+  "known_huipao_catalog_ids_added_2026_12_21": [
+    "LN7OlWmEy94gpLm2dKbJ"
+  ],
+  "known_huipao_catalog_ids_added_2026_12_21_notes": {
+    "LN7OlWmEy94gpLm2dKbJ": "思凯乐2027第五届下花园超级越野赛（张家口）；越野且超出范围，不收"
+  },
+  "known_guolong_event_ids_added_2026_12_21": []
 }

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-21T09:45:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "compared_to": "2026-12-14",
+  "source_checks": [
+    {
+      "group": "huipao",
+      "checked_at": "2026-12-21T09:24:00+08:00",
+      "status": "readable",
+      "coverage": "目录1–18页，新闻1–8页标题，NB/总裁/登高/奉贤详情，新ID详情",
+      "new_ids": [
+        "LN7OlWmEy94gpLm2dKbJ"
+      ],
+      "notes": "主列表唯一新 ID LN7OlWmEy94gpLm2dKbJ 下花园超级越野赛，不收。新闻新见 12/17 西安马拉松违规人员处罚公告，无关。新闻详情 /post/ 仍返回错误页。"
+    },
+    {
+      "group": "guolong",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable",
+      "coverage": "赛事目录、新闻mid=49914、公告mid=49913、912728、总裁PC与移动页、金山平湖",
+      "new_ids": [],
+      "notes": "无新 ID；总裁、金山平湖已结束。"
+    },
+    {
+      "group": "xuanda",
+      "checked_at": "2026-12-21T09:24:00+08:00",
+      "status": "readable_after_retry",
+      "coverage": "新闻、规程、报名须知、领物通知",
+      "new_ids": [],
+      "notes": "bmxz 首次 SSL 失败，09:24 重试成功。新闻新增配速员名单、参赛号码开放查询，不是报名重开；领物页仍「该部分内容更新中」。"
+    },
+    {
+      "group": "donghao",
+      "checked_at": "2026-12-21T09:31:00+08:00",
+      "status": "browser_ok",
+      "coverage": "HTTP壳；公开API公告详情3400–3470、eventsNews/235、event query；09:22浏览器渲染",
+      "new_ids": [
+        "3410",
+        "3411"
+      ],
+      "notes": "HTTP 只有 JS 壳。API：新公告 3410/3411 为 12/18 上海 10 公里精英赛装备领取通知（12/25–26 领物），不是报名变化；3406 香港站女子十公里夜跑，不收；canEntry=0。浏览器渲染：公告列表共 99 条，最新 2026-12-18 装备领取通知；10K 页「我要报名」「立即报名」disabled；页内公告 12-18 领物、11-16 补充抽签、10-23 延期。",
+      "checked_until": "2026-12-21T09:31:00+08:00"
+    },
+    {
+      "group": "xempower",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable",
+      "coverage": "首页、新闻中心",
+      "new_ids": [],
+      "notes": "新闻仍是旧稿。"
+    },
+    {
+      "group": "umay",
+      "checked_at": "2026-12-21T09:24:00+08:00",
+      "status": "failed_catalog",
+      "coverage": "官网、嘉兴站",
+      "new_ids": [],
+      "notes": "官网 https/http 仍失败（SSL EOF / 连接被关闭）；嘉兴站 http 本轮可读，仍是 2026 届。公司总目录不算查完。"
+    },
+    {
+      "group": "borun",
+      "checked_at": "2026-12-21T09:31:00+08:00",
+      "status": "readable",
+      "coverage": "products 首页及 ?page=2–5，info",
+      "new_ids": [],
+      "notes": "products 1–5 页详情 URL 与 12-14 基线一致；info 无范围内新增。"
+    },
+    {
+      "group": "rtt",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable_entry_closed_full",
+      "coverage": "新闻1页、规程、须知、最酷86950",
+      "new_ids": [],
+      "notes": "新闻最新仍是 11/17 赛事包领取等稿；86950 仍已关闭、已报满。"
+    },
+    {
+      "group": "shengba",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable_single_event_only",
+      "coverage": "黄浦官网首页",
+      "new_ids": [],
+      "notes": "仍是 2026 黄浦半程。"
+    },
+    {
+      "group": "dafeng",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable",
+      "coverage": "新闻mid=76061",
+      "new_ids": [],
+      "notes": "无相关变化。"
+    },
+    {
+      "group": "suao",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "partial_corporate_catalog_missing",
+      "coverage": "证据页907169，最酷81804/32366/56761，锡山官网",
+      "new_ids": [],
+      "notes": "太仓、西山漾、太湖 10K 入口仍已关闭。锡山官网本轮可读，仍是 2026 宛山湖全程。公司总目录仍缺。"
+    },
+    {
+      "group": "standard_chartered_10k",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable_monitor_next",
+      "coverage": "https://sc.chinarun.com/",
+      "new_ids": [],
+      "notes": "仍是 2026 届。"
+    },
+    {
+      "group": "fuyi",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable_event_pages_corporate_catalog_missing",
+      "coverage": "汇跑A63XdLj8e4Jglq0JqwoM、赛会通913017、最酷52341",
+      "new_ids": [],
+      "notes": "最酷仍已关闭、各组已截止；赛会通仍报名已截止。"
+    },
+    {
+      "group": "tongxiang_half",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable_closed",
+      "coverage": "中国马拉松/最酷/黑练66254",
+      "new_ids": [],
+      "notes": "最酷已截止，黑练报名已结束（见窗口变化）。"
+    },
+    {
+      "group": "fengxian_newyear_run",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable_closed",
+      "coverage": "汇跑详情、最酷12096、中国马拉松/黑练/最酷71325",
+      "new_ids": [],
+      "notes": "已关闭/已截止（见窗口变化）。"
+    },
+    {
+      "group": "wuxi_marathon",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "readable",
+      "coverage": "官网首页、规程、报名须知、中国马拉松/最酷21203",
+      "new_ids": [],
+      "notes": "仍在预报名期。"
+    },
+    {
+      "group": "wuzhong",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "failed_official",
+      "coverage": "官网",
+      "new_ids": [],
+      "notes": "HTTP 500「当前页面升级维护中」。"
+    },
+    {
+      "group": "wse",
+      "checked_at": "2026-12-21T09:23:00+08:00",
+      "status": "browser_ok",
+      "coverage": "https://www.wse.run/p/match",
+      "new_ids": [],
+      "notes": "HTTP 200 空白页；09:22 浏览器渲染成功。沪苏杭相关 10K 只有 WSE10KOPEN 南京站 2027.02.21，不收；其余为田径公开赛。"
+    },
+    {
+      "group": "gapfill",
+      "checked_at": "2026-12-21T09:40:00+08:00",
+      "status": "partial",
+      "coverage": "最酷江浙1–2页、新开报名列表、最酷资讯1–6页，黑练沪苏浙日历，中国马拉松首页，浙马官网，公开检索",
+      "new_ids": [],
+      "notes": "浙马移动端 410，PC 官网可读，无相关变化。新见条目见「不扩收」。",
+      "checked_until": "2026-12-21T09:40:00+08:00"
+    }
+  ],
+  "known_huipao_catalog_ids_added_2026_12_21": [
+    "LN7OlWmEy94gpLm2dKbJ"
+  ],
+  "known_guolong_event_ids_added_2026_12_21": [],
+  "samples": {
+    "huipao_nb10k": "https://www.ihuipao.com/race/yOVK1dkmkYk3jY4wQ2or",
+    "huipao_nb10k_verified_2026_12_21": true,
+    "huipao_zongcai": "https://www.ihuipao.com/race/n6MVGlkDopQOjwvZWQB3",
+    "huipao_zongcai_verified_2026_12_21": true,
+    "guolong_zongcai_ended": true,
+    "guolong_jinshan_ended": true,
+    "guolong_zongcai_jinshan_verified_2026_12_21": true,
+    "xuanda_westbund10k_news_verified_2026_12_21": true
+  }
+}
