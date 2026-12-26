@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-21T09:45:00+08:00",
+  "captured_at": "2026-12-26T14:10:00+08:00",
   "timezone": "Asia/Shanghai",
-  "site_version_compared": "2026-12-14 版 41 场；对照 2026-12-21 巡检，更新后仍为 41 场",
+  "site_version_compared": "2026-12-21 版 41 场；对照 2026-12-26 巡检，更新后为 46 场",
   "scope": "保留现站上海/杭州出发约2小时地理口径，仅半程及公路10K；不设未来三个月上限；全国目录先发现再筛",
-  "completeness": "14 组登记来源及补漏层已逐项打开或尝试；新增 0 场；奉贤元旦迎新跑 10K、桐乡半程截止已过，移出还能报名；无锡马拉松·半程仍可报至 12/31 17:00；登高/西山漾/太仓/嘉定等入口仍关闭；有迈官网仍失败，嘉兴站可读；吴中官网 HTTP 500；上马 HTTP 仅 JS 壳，已用 API 与浏览器渲染复核；WSE 本轮浏览器渲染成功；汇跑新闻 /post/ 仍失败",
+  "completeness": "14 组登记来源及补漏层已逐项打开或尝试；补漏新增 5 场（临安10K、长兴玫瑰跑10K、静安10K、临平半程定档、西湖半程）；还能报名：临安10K、无锡马拉松·半程、静安10K、长兴夹浦玫瑰跑10K；有迈官网仍失败，嘉兴站本轮失败；吴中官网 HTTP 500；上马 API 公告 3408–3479 无 3411 之后新增；善跑首页见南京/盐城/宿迁开报但超出范围；汇跑目录 1–18 与新闻 1–8 结构不变，主列表 5 个新 ID 均超出范围；苏奥证据页可读、推荐变化为南北湖登高；WSE 浏览器渲染；汇跑新闻 /post/ 仍失败",
   "sources": [
     {
       "group": "huipao",
@@ -18361,5 +18361,20 @@
   "known_huipao_catalog_ids_added_2026_12_21_notes": {
     "LN7OlWmEy94gpLm2dKbJ": "思凯乐2027第五届下花园超级越野赛（张家口）；越野且超出范围，不收"
   },
-  "known_guolong_event_ids_added_2026_12_21": []
+  "known_guolong_event_ids_added_2026_12_21": [],
+  "known_huipao_catalog_ids_added_2026_12_26": [
+    "9vlORY0b3Qyn9GmM3a8N",
+    "wkarNB0GyQ3gP7DR1LMg",
+    "rYE2g8DvzBEvWxD647y5",
+    "VApq2KDVR7vZpMDGz4oN",
+    "eAJ9w3DgEvePoR0qnE1o"
+  ],
+  "known_huipao_catalog_ids_added_2026_12_26_notes": {
+    "9vlORY0b3Qyn9GmM3a8N": "2027北京元旦早餐跑等北京系列，超出范围，不收",
+    "wkarNB0GyQ3gP7DR1LMg": "北京轨迹联赛相关，超出范围，不收",
+    "rYE2g8DvzBEvWxD647y5": "北京新年长跑节，超出范围，不收",
+    "VApq2KDVR7vZpMDGz4oN": "战马厦门越野赛，越野，不收",
+    "eAJ9w3DgEvePoR0qnE1o": "汇跑目录新 ID，超出范围或越野，不收"
+  },
+  "known_guolong_event_ids_added_2026_12_26": []
 }
