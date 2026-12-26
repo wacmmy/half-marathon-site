@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-26T14:10:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "compared_to": "2026-12-21",
+  "source_checks": [
+    {
+      "group": "huipao",
+      "checked_at": "2026-12-26T14:05:00+08:00",
+      "status": "readable",
+      "coverage": "目录1–18页，新闻1–8页标题，NB10K上海与总裁10K样本，新catalog ID详情",
+      "new_ids": [
+        "9vlORY0b3Qyn9GmM3a8N",
+        "wkarNB0GyQ3gP7DR1LMg",
+        "rYE2g8DvzBEvWxD647y5",
+        "VApq2KDVR7vZpMDGz4oN",
+        "eAJ9w3DgEvePoR0qnE1o"
+      ],
+      "notes": "目录与新闻页结构与12-21一致；5个新catalog ID均为北京/越野等超出范围；NB10K上海与总裁10K样本已核；新闻详情/post/仍失败。"
+    },
+    {
+      "group": "guolong",
+      "checked_at": "2026-12-26T14:05:00+08:00",
+      "status": "readable",
+      "coverage": "赛事ID目录页1–3至已知条目",
+      "new_ids": [],
+      "notes": "无新范围内赛事ID；总裁与金山平湖已结束。"
+    },
+    {
+      "group": "xuanda",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "readable",
+      "coverage": "新闻、规程bmxz、报名须知jsgc、领物ljgg",
+      "new_ids": [],
+      "notes": "新闻新增参赛攻略、赛道初体验、联动福利、交通管制，不是报名重开；bmxz/jsgc/ljgg与上轮一致，ljgg仍「该部分内容更新中」。"
+    },
+    {
+      "group": "donghao",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "browser_ok",
+      "coverage": "公开API公告3408–3479；浏览器渲染公告列表与10K页",
+      "new_ids": [],
+      "notes": "3411之后无新公告；浏览器渲染公告列表99条，最新2026-12-18装备领取；10K「我要报名」「立即报名」仍disabled。"
+    },
+    {
+      "group": "xempower",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "readable",
+      "coverage": "首页、新闻中心",
+      "new_ids": [],
+      "notes": "首页新见南京仙林半马、南京半马、盐城马拉松、宿迁马拉松报名开启，均超出约2小时；新闻中心与上轮一致。"
+    },
+    {
+      "group": "umay",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "failed_catalog",
+      "coverage": "官网、嘉兴赛事站",
+      "new_ids": [],
+      "notes": "官网broken pipe；嘉兴站empty reply/timeout。未计为完全检查。"
+    },
+    {
+      "group": "borun",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "readable",
+      "coverage": "products首页?page=1–5，info",
+      "new_ids": [],
+      "notes": "products 1–5与12-21基线一致；info无范围内新增。"
+    },
+    {
+      "group": "rtt",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "readable_entry_closed_full",
+      "coverage": "新闻、规程、须知、最酷86950",
+      "new_ids": [],
+      "notes": "新闻/规程/须知与上轮一致；86950仍已关闭已报满。"
+    },
+    {
+      "group": "shengba",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "readable_single_event_only",
+      "coverage": "黄浦官网首页",
+      "new_ids": [],
+      "notes": "仍2026黄浦半程。"
+    },
+    {
+      "group": "dafeng",
+      "checked_at": "2026-12-26T14:06:00+08:00",
+      "status": "readable",
+      "coverage": "新闻mid=76061",
+      "new_ids": [],
+      "notes": "可读；仅浏览数等计数漂移，无赛事变化。"
+    },
+    {
+      "group": "suao",
+      "checked_at": "2026-12-26T14:07:00+08:00",
+      "status": "partial_corporate_catalog_missing",
+      "coverage": "证据页907169，最酷81804/32366/56761，锡山官网",
+      "new_ids": [],
+      "notes": "证据页可读，推荐位变化含南北湖新年登高（徒步毅行不收）；太仓、西山漾、太湖10K入口仍关闭；公司总目录仍缺。"
+    },
+    {
+      "group": "standard_chartered_10k",
+      "checked_at": "2026-12-26T14:07:00+08:00",
+      "status": "readable_monitor_next",
+      "coverage": "https://sc.chinarun.com/",
+      "new_ids": [],
+      "notes": "仍2026届。"
+    },
+    {
+      "group": "fuyi",
+      "checked_at": "2026-12-26T14:07:00+08:00",
+      "status": "readable_event_pages_corporate_catalog_missing",
+      "coverage": "汇跑A63XdLj8e4Jglq0JqwoM、赛会通913017、最酷52341",
+      "new_ids": [],
+      "notes": "仍已关闭/报名已截止。"
+    },
+    {
+      "group": "tongxiang_half",
+      "checked_at": "2026-12-26T14:07:00+08:00",
+      "status": "readable_closed",
+      "coverage": "中国马拉松/最酷/黑练66254",
+      "new_ids": [],
+      "notes": "仍已截止。"
+    },
+    {
+      "group": "fengxian_newyear_run",
+      "checked_at": "2026-12-26T14:07:00+08:00",
+      "status": "readable_closed",
+      "coverage": "汇跑详情、最酷12096",
+      "new_ids": [],
+      "notes": "仍已关闭。"
+    },
+    {
+      "group": "wuxi_marathon",
+      "checked_at": "2026-12-26T14:07:00+08:00",
+      "status": "readable",
+      "coverage": "官网规程/报名须知、最酷21203",
+      "new_ids": [],
+      "notes": "仍开放预报名至12/31 17:00；最酷仍点此报名。"
+    },
+    {
+      "group": "wuzhong",
+      "checked_at": "2026-12-26T14:07:00+08:00",
+      "status": "failed_official",
+      "coverage": "吴中官网",
+      "new_ids": [],
+      "notes": "HTTP 500 当前页面升级维护中。"
+    },
+    {
+      "group": "wse",
+      "checked_at": "2026-12-26T14:08:00+08:00",
+      "status": "browser_ok",
+      "coverage": "https://www.wse.run/p/match 浏览器渲染",
+      "new_ids": [],
+      "notes": "范围内公路10K/半程无新赛；南京WSE10K与田径公开赛排除。"
+    },
+    {
+      "group": "gapfill",
+      "checked_at": "2026-12-26T14:10:00+08:00",
+      "status": "found_new_in_scope",
+      "coverage": "最酷江浙列表与资讯，黑练沪苏浙日历与赛事页，中国马拉松首页，公开检索",
+      "new_ids": [
+        "linan10k",
+        "changxing10k",
+        "jingan10k",
+        "linping",
+        "xihu-half"
+      ],
+      "notes": "补漏发现5场范围内赛事并收录；其他见附注与REPORT不扩收项。"
+    }
+  ],
+  "known_huipao_catalog_ids_added_2026_12_26": [
+    "9vlORY0b3Qyn9GmM3a8N",
+    "wkarNB0GyQ3gP7DR1LMg",
+    "rYE2g8DvzBEvWxD647y5",
+    "VApq2KDVR7vZpMDGz4oN",
+    "eAJ9w3DgEvePoR0qnE1o"
+  ],
+  "known_guolong_event_ids_added_2026_12_26": [],
+  "races_added": 5,
+  "races_total_after": 46,
+  "open_registration_expected": [
+    "linan10k",
+    "wuxi-half",
+    "jingan10k",
+    "changxing10k"
+  ]
+}
